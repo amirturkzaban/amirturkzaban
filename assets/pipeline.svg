@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-label="Pipeline: denoise, equalize, sharpen">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#64748b"/></marker>
+<linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#f0abfc"/></linearGradient></defs>
+<style>
+.h{font:700 20px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#e2e8f0}
+.n{font:700 14px 'Courier New',Consolas,monospace;fill:#7dd3fc}
+.t{font:700 22px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#f8fafc}
+.d{font:500 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#94a3b8}
+.f{font:500 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#94a3b8}
+.bx{stroke:#334155;animation:lit 6s infinite}
+@keyframes lit{0%,100%{stroke:#334155}6%,22%{stroke:#a78bfa}30%{stroke:#334155}}
+</style>
+<rect width="1000" height="230" rx="16" fill="#0b1020"/>
+<text class="h" x="60" y="38">Order matters: denoise → equalize → sharpen</text>
+<g class="box" style="animation-delay:0.0s"><rect x="60" y="62" width="190" height="96" rx="14" fill="#0f172a" stroke-width="2" class="bx" style="animation-delay:0.0s"/>
+<text x="78" y="92" class="n">01</text><text x="78" y="122" class="t">Denoise</text><text x="78" y="144" class="d">Median + Gaussian</text></g><g class="box" style="animation-delay:1.5s"><rect x="290" y="62" width="190" height="96" rx="14" fill="#0f172a" stroke-width="2" class="bx" style="animation-delay:1.5s"/>
+<text x="308" y="92" class="n">02</text><text x="308" y="122" class="t">Equalize</text><text x="308" y="144" class="d">Histogram / CLAHE</text></g><g class="box" style="animation-delay:3.0s"><rect x="520" y="62" width="190" height="96" rx="14" fill="#0f172a" stroke-width="2" class="bx" style="animation-delay:3.0s"/>
+<text x="538" y="92" class="n">03</text><text x="538" y="122" class="t">Sharpen</text><text x="538" y="144" class="d">Laplacian, always last</text></g><g class="box" style="animation-delay:4.5s"><rect x="750" y="62" width="190" height="96" rx="14" fill="#0f172a" stroke-width="2" class="bx" style="animation-delay:4.5s"/>
+<text x="768" y="92" class="n">04</text><text x="768" y="122" class="t">Result</text><text x="768" y="144" class="d">Clean, high contrast</text></g><path d="M256 110 H286" stroke="#64748b" stroke-width="2" marker-end="url(#ah)"/><path d="M486 110 H516" stroke="#64748b" stroke-width="2" marker-end="url(#ah)"/><path d="M716 110 H746" stroke="#64748b" stroke-width="2" marker-end="url(#ah)"/>
+<circle r="5" fill="url(#gr)"><animateMotion dur="6s" repeatCount="indefinite" path="M70 110 H930"/></circle>
+<text class="f" x="60" y="196">Denoise first: ~20 dB PSNR  •  Sharpen first: ~13 dB PSNR (synthetic test image)</text>
+</svg>
