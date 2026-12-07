@@ -100,7 +100,7 @@ A step-by-step tutorial on histogram equalization, median, Gaussian and Laplacia
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)](https://github.com/amirturkzaban)
 [![Kaggle](https://img.shields.io/badge/-Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-torkzaban-5a78a2286/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:f0abfc&height=110&section=footer" width="100%" alt=""/>
 
