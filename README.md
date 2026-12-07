@@ -25,28 +25,16 @@ I like turning ideas into working projects, from research prototypes to small AI
 
 ---
 
-### ⭐ Featured: Medical Image Enhancement
-
-A step-by-step tutorial on histogram equalization, median, Gaussian and Laplacian filters, and why the **order of operations** matters.
-
-<div align="center">
-<img src="assets/pipeline.svg" alt="Pipeline: denoise, equalize, sharpen" width="100%"/>
-</div>
-
-👉 [Open the repository](https://github.com/amirturkzaban/medical-image-enhancement)
-
----
 
 ### 🧪 Projects
 
 | Project | What it is |
 |---|---|
-| 🩻 [Medical Image Enhancement](https://github.com/amirturkzaban/medical-image-enhancement) | Filters + histogram equalization tutorial with PSNR / SSIM comparison |
 | 🚗 Real-time Multi-Object Tracking | YOLOv8 + ByteTrack on UA-DETRAC, evaluated with TrackEval |
 | 🗣️ Visual Active Speaker Detection | Two-stream audio-visual model (ResNet-18 + MFCC CNN) on AVA |
 | ✍️ Persian Handwritten Text Recognition | CRNN + CTC loss pipeline in PyTorch (Khayyam dataset) |
 | 🔎 RAG Question Answering | Small retrieval-augmented QA prototype |
-| 🎧 Lyra English | AI-powered English learning channel (@LyraEnglish) |
+
 
 > Replace the plain names with repository links as you publish each project.
 
